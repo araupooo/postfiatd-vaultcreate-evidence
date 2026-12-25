@@ -1,0 +1,11 @@
+name: tamper-abort-expected-failure
+on: [workflow_dispatch]
+jobs:
+  tamper-abort:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tampered manifest check must fail
+        run: |
+          printf 'x' >> evidence/2026-12-25-vaultcreate/REPORT.md
+          cd evidence/2026-12-25-vaultcreate && sha256sum -c MANIFEST.sha256

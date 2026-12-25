@@ -1,0 +1,29 @@
+name: evidence
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Harness
+        run: |
+          python3 evidence/2026-12-25-vaultcreate/harness/model.py
+          git diff --exit-code -- evidence/2026-12-25-vaultcreate/logs
+      - name: Upstream pin
+        run: |
+          git clone --filter=blob:none https://github.com/postfiatorg/postfiatd upstream
+          git -C upstream fetch --depth 1 origin 0085a1ff885d6a446369cf73a4430f75af22be55
+          git -C upstream checkout 0085a1ff885d6a446369cf73a4430f75af22be55
+          sh evidence/2026-12-25-vaultcreate/scripts/verify-upstream-pin.sh upstream
+      - name: Manifest
+        run: cd evidence/2026-12-25-vaultcreate && sha256sum -c MANIFEST.sha256
+      - name: Tamper detection
+        run: |
+          cp -r evidence/2026-12-25-vaultcreate /tmp/tamper
+          printf 'x' >> /tmp/tamper/REPORT.md
+          cd /tmp/tamper && ! sha256sum -c MANIFEST.sha256
+      - name: Clean clone
+        run: |
+          git clone . /tmp/clean-clone
+          cd /tmp/clean-clone && python3 evidence/2026-12-25-vaultcreate/harness/model.py
+          cd /tmp/clean-clone/evidence/2026-12-25-vaultcreate && sha256sum -c MANIFEST.sha256
