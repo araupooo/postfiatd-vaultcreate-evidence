@@ -1,0 +1,15 @@
+$ git clone pack16 clean-clone
+clone HEAD: a30bc64ebbc0f7517b65b4eaca0e472dfa224927
+$ python3 evidence/2026-12-25-vaultcreate/harness/model.py
+HARNESS PASS: 48/48 cases passed
+digest: 3f329591687cb5a98994a2364576216949e1928fe94a8c7258b37ee90e265c94
+$ cmp logs/harness.json (clone vs original)
+byte-identical
+$ sha256sum -c MANIFEST.sha256
+REPORT.md: OK
+INDEX.md: OK
+harness/model.py: OK
+scripts/verify-upstream-pin.sh: OK
+logs/harness.json: OK
+logs/harness.log: OK
+clean-clone-transcript.txt: OK
