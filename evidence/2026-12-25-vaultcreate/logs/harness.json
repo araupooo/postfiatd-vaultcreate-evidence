@@ -1,0 +1,249 @@
+{
+  "cases": [
+    {
+      "case": "format_tt_vault_create_65_delegatable",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "extra_features_mpt_v1_off_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "extra_features_mpt_v1_on_no_domain",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "extra_features_domain_without_perm_domains",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "extra_features_domain_with_perm_domains",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_mask_private_allowed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_mask_nontransferable_allowed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_mask_both_allowed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "flags_mask_unknown_bit_rejected",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_data_at_max_256",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_data_257_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_policy_fcfs_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_policy_other_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_domain_zero_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_domain_public_vault_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_domain_private_ok",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_assets_max_negative",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_meta_empty_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_meta_at_max_1024",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_meta_1025_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_scale_iou_at_max_18",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_scale_iou_19_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_scale_mpt_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preflight_scale_native_malformed",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_can_add_holding_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_pseudo_issuer_iou_wrong_asset",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_pseudo_issuer_mpt_wrong_asset",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_native_skips_pseudo_check",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_frozen_iou_tec_frozen",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_frozen_mpt_tec_locked",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_domain_missing_object_not_found",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_address_collision_retryable",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "preclaim_order_pseudo_before_frozen",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_owner_missing_tef_internal",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_dir_link_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_insufficient_reserve_after_owner_count_plus2",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_add_empty_holding_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_iou_default_scale_6",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_iou_scale_zero_field_absent",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_native_scale_zero",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_transferable_share_flags",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_nontransferable_no_trade_flags",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_private_require_auth_and_owner_auth",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_private_nontransferable_flags",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_vault_zero_balances_default_policy",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_share_issuance_error_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_owner_authorize_error_passthrough",
+      "detail": "ok",
+      "pass": true
+    },
+    {
+      "case": "apply_private_authorize_error_passthrough",
+      "detail": "ok",
+      "pass": true
+    }
+  ],
+  "digest": "3f329591687cb5a98994a2364576216949e1928fe94a8c7258b37ee90e265c94",
+  "overall_pass": true,
+  "passed": 48,
+  "pin": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "total": 48
+}
